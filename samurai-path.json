@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "en": "This is the way.",
+      "jp": "これが道だ。",
+      "romaji": "kore ga michi da."
+    },
+    {
+      "en": "Honor first.",
+      "jp": "名誉が先だ。",
+      "romaji": "meiyo ga saki da."
+    },
+    {
+      "en": "Draw your blade.",
+      "jp": "刀を抜け。",
+      "romaji": "katana o nuke."
+    },
+    {
+      "en": "A calm mind.",
+      "jp": "心静かに。",
+      "romaji": "kokoro shizuka ni."
+    },
+    {
+      "en": "Face me.",
+      "jp": "相手をしろ。",
+      "romaji": "aite o shiro."
+    },
+    {
+      "en": "I accept fate.",
+      "jp": "運命を受け入れる。",
+      "romaji": "unmei o ukeireru."
+    },
+    {
+      "en": "Strength with kindness.",
+      "jp": "強さと優しさ。",
+      "romaji": "tsuyosa to yasashisa."
+    },
+    {
+      "en": "Live with pride.",
+      "jp": "誇りを持って生きろ。",
+      "romaji": "hokori o motte ikiro."
+    }
+  ]
+}

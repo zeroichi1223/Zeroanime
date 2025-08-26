@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "en": "Fight!",
+      "jp": "戦え！",
+      "romaji": "tatakae!"
+    },
+    {
+      "en": "Give your heart!",
+      "jp": "心臓を捧げよ！",
+      "romaji": "shinzō o sasageyo!"
+    },
+    {
+      "en": "For freedom.",
+      "jp": "自由のために。",
+      "romaji": "jiyū no tame ni."
+    },
+    {
+      "en": "I choose to live.",
+      "jp": "私は生きる！",
+      "romaji": "watashi wa ikiru!"
+    },
+    {
+      "en": "Move forward.",
+      "jp": "進め。",
+      "romaji": "susume."
+    },
+    {
+      "en": "Don't look away.",
+      "jp": "目を逸らすな。",
+      "romaji": "me o sorasuna."
+    },
+    {
+      "en": "We won't retreat.",
+      "jp": "退かない。",
+      "romaji": "hikkanai."
+    },
+    {
+      "en": "Trust your comrades.",
+      "jp": "仲間を信じろ。",
+      "romaji": "nakama o shinjiro."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "en": "I'm home.",
+      "jp": "ただいま。",
+      "romaji": "tadaima."
+    },
+    {
+      "en": "Welcome back.",
+      "jp": "おかえり。",
+      "romaji": "okaeri."
+    },
+    {
+      "en": "Let's eat!",
+      "jp": "いただきます。",
+      "romaji": "itadakimasu."
+    },
+    {
+      "en": "Thank you for the meal.",
+      "jp": "ごちそうさまでした。",
+      "romaji": "gochisōsama deshita."
+    },
+    {
+      "en": "See you tomorrow.",
+      "jp": "また明日。",
+      "romaji": "mata ashita."
+    },
+    {
+      "en": "Take care.",
+      "jp": "気をつけて。",
+      "romaji": "ki o tsukete."
+    },
+    {
+      "en": "It's a beautiful day.",
+      "jp": "いい天気だね。",
+      "romaji": "ii tenki da ne."
+    },
+    {
+      "en": "Good night.",
+      "jp": "おやすみ。",
+      "romaji": "oyasumi."
+    }
+  ]
+}
